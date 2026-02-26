@@ -32,7 +32,7 @@ python3 lambda_sweep_cpp.py --exe ./aleae_steps --infile lambda.in --rfile lambd
 ### Prob.3 (a)
 
 ```bash
-./aleae hw3_mul_log.in hw3_mul_log.r 2000 20000 0
+./aleae hw3_mul_log.in hw3_mul_log.r 2000 100000 0
 ```
 
 ### Prob.3 (b)
